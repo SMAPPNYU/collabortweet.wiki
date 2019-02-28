@@ -14,6 +14,8 @@ On this page, we discuss ideas for features that we want to implement. Please cr
 
 ### Data Access
 - Avoid current necessity of direct commandline access to the database (risk of data loss, people w/o sql/commandline knowledge will have a harder time)
-- Implement backup
+- Data backup
 
 ### Documentation
+- document features for the lab (users)
+- improve development documentation
