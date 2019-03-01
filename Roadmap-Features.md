@@ -6,6 +6,15 @@ On this page, we discuss ideas for features that we want to implement. Please cr
 - Restrict access to labeling by labelers via assignment
 
 ### Task Management
+- Set up a rudimentary dashboard for admins to:
+    * Create / delete / archive tasks
+    * Assign labelers to tasks
+    * Check task status
+    * Get basic task statistics (optional): 
+        + number of objects labeled
+        + intercoder reliability
+        + labeler feedback (optional, but could be neat so labelers can submit quick comments for feedback on the task/interface)
+        + Time spent labeler x tasks
 
 
 ### Label Object Display
