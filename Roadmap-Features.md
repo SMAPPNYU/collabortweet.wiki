@@ -1,7 +1,7 @@
 On this page, we discuss ideas for features that we want to implement. Please create an issue+branch and reference it here if you are working on something.
 
 ### User Management
-[] Create a User/Password login system
+[ ] Create a User/Password login system
 - Create User access tiers (admins, labelers)
 - Restrict access to labeling by labelers via assignment
 
