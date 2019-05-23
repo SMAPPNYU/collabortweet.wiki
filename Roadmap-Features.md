@@ -8,9 +8,9 @@ On this page, we discuss ideas for features that we want to implement. Please cr
 ### Task Management
 - [ ] Set up a rudimentary dashboard for admins to:
     * [ ] Create / delete / archive tasks
-    * Assign labelers to tasks
-    * Check task status
-    * Get basic task statistics (optional): 
+    * [ ] Assign labelers to tasks
+    * [ ] Check task status
+    * [ ] Get basic task statistics (optional): 
         + number of objects labeled
         + intercoder reliability
         + labeler feedback (optional, but could be neat so labelers can submit quick comments for feedback on the task/interface)
@@ -18,13 +18,13 @@ On this page, we discuss ideas for features that we want to implement. Please cr
 
 
 ### Label Object Display
-- Specific to Twitter: More appealing display of tweets that are not available via the oEmbed API
-- Create nice default html templates for labeling targets from common Platforms (Twitter, Reddit, Facebook, Youtube,...)
+- [ ] Specific to Twitter: More appealing display of tweets that are not available via the oEmbed API
+- [ ] Create nice default html templates for labeling targets from common Platforms (Twitter, Reddit, Facebook, Youtube,...)
 
 ### Data Access
-- Avoid current necessity of direct commandline access to the database (risk of data loss, people w/o sql/commandline knowledge will have a harder time)
-- Data backup
+- [ ] Avoid current necessity of direct commandline access to the database (risk of data loss, people w/o sql/commandline knowledge will have a harder time)
+- [ ] Data backup
 
 ### Documentation
-- document features for the lab (users)
-- improve development documentation
+- [ ] document features for the lab (users)
+- [ ] improve development documentation
