@@ -2,12 +2,12 @@ On this page, we discuss ideas for features that we want to implement. Please cr
 
 ### User Management
 - [ ] Create a User/Password login system
-- Create User access tiers (admins, labelers)
-- Restrict access to labeling by labelers via assignment
+- [ ] Create User access tiers (admins, labelers)
+- [ ] Restrict access to labeling by labelers via assignment
 
 ### Task Management
-- Set up a rudimentary dashboard for admins to:
-    * Create / delete / archive tasks
+- [ ] Set up a rudimentary dashboard for admins to:
+    * [ ] Create / delete / archive tasks
     * Assign labelers to tasks
     * Check task status
     * Get basic task statistics (optional): 
