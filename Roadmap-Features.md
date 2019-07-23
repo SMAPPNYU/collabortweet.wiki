@@ -6,6 +6,7 @@ On this page, we discuss ideas for features that we want to implement. Please cr
 - [ ] Restrict access to labeling by labelers via assignment
 
 ### Task Management
+- [ ] Add paging or filtering to task stats (current loads *all* labeled items on one page, which can be slow or problematic for embedded content like YouTube videos)
 - [ ] Set up a rudimentary dashboard for admins to:
     * [ ] Create / delete / archive tasks
     * [ ] Assign labelers to tasks
